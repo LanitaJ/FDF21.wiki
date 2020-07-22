@@ -3,22 +3,33 @@ Grade: 125 from 100.
 
 Written on MacOS
 ***
-### Allowed functions
-![](https://github.com/LanitaJ/Libft21/blob/master/Screen%20Shot%202019-02-15%20at%2011.08.27.png)
+
+First graphical project in "School 21".
+![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.27.33%20PM.png)
+
+### Rules
+![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.25.35%20PM.png)
 ### Installation
 In the root of your repo, run this command:
 
 `git clone https://github.com/LanitaJ/FDF21.git fdf`
 ### Usage
-1.
+1. make
 
-2.cd libft
+2. ./fdf *filename*
 
-3.make
+For example:
 
-4.cd ..
+`./fdf test_maps/42.fdf`
 
-5.Enjoy :)
+3.Enjoy :)
 
 
-First graphical project in "School 21". Libft is library of functions on C language.
+
+
+### Maps
+
+![](First graphical project in "School 21". ![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.27.33%20PM.png))
+
+### Mark
+![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.24.37%20PM.png)
