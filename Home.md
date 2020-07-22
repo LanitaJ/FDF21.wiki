@@ -29,7 +29,11 @@ For example:
 
 ### Maps
 
-![](First graphical project in "School 21". ![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.27.33%20PM.png))
+![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.34.52%20PM.png)
+
+![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.36.10%20PM.png)
+
+![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.38.05%20PM.png)
 
 ### Mark
 ![](https://github.com/LanitaJ/FDF21/blob/master/screenshots/Screen%20Shot%202020-07-22%20at%206.24.37%20PM.png)
